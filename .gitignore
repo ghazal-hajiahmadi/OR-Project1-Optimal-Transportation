@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+paper/
+Project1.pdf
+results/benchmark_test.csv
